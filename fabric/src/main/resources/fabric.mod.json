@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "matesignalextended",
+  "version": "${version}",
+  "name": "MateSignalExtended",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "AGPL-3.0-only",
+  "icon": "assets/matesignalextended/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.zyklone.matesignalextended.fabric.MateSignalExtendedFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
